@@ -1,0 +1,147 @@
+html{
+    font-family: Arial, sans-serif;
+    background-color:black;
+
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.mainP{
+    width: 800px;
+    height: 650px;
+
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+
+    background-color: #121212;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    margin: auto;
+
+}
+
+.myH1{
+    color: #00FFFF;
+    padding: 30px 50px 0 50px;
+    font-size: 40px;
+}
+
+
+.hand{
+    margin: 5px;
+    padding: 8px 22px;
+    font-size: 22px;
+    color: #00FFFF;
+    background-color: #111111;
+    border: 1px solid #00FFFF;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.4s;
+}
+
+.hand:hover{
+    background-color: #00FFFF;
+    color: #111111;
+}
+
+
+
+
+
+
+
+.uVSc{
+    height: 230px;
+    width: 420px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.you {
+    display: flex;
+    flex-direction: column;
+}
+
+.pyou {
+    padding: 15px 0;
+    margin: 0;               /* scoate marginile implicite */
+    margin-bottom: 15px;     /* doar spațiu controlat sub You */
+    font-size: 25px;
+    margin-left: 35px;
+    color: white;
+    font-weight: 600;
+
+}
+
+.interogationP {
+    margin: 0;               /* scoate marginile implicite */
+    font-size: 90px;
+}
+
+
+
+
+
+.computer{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.pcomputer{
+    padding: 15px 0;
+    margin: 0;              
+    margin-bottom: 15px;     
+    font-size: 25px;
+    margin-left: 0;
+    color: white;
+    font-weight: 600;
+
+}
+
+
+
+
+
+
+.VSp p{
+    font-size: 30px;
+    background-color: #00FFFF;
+    padding: 10px 20px;    
+    font-weight: 600;
+    border-radius: 10px;
+
+}
+
+.VSp {
+    margin-top: 25px;
+}
+
+#myH3{
+    font-size: 30px;
+    color: white;
+}
+
+
+
+
+
+
+.score{
+    width: calc(100% - 250px);
+    display: flex;
+    justify-content: space-between;
+    color: #00FFFF;
+    font-size: 20px;
+}
